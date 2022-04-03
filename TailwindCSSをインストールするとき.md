@@ -61,7 +61,8 @@ Vue.config.productionTip = false
 
 ![image](https://user-images.githubusercontent.com/23257859/161420998-12076cbe-7f0b-4e41-b0b6-2ed6886fac20.png)
 
-
+### コンパイル
+tokei@DESKTOP-VGI8H91:~/develop/100Sogo_WebApl/frontend$ npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 
 
 
