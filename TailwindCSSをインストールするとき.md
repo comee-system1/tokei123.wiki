@@ -64,7 +64,8 @@ Vue.config.productionTip = false
 ### コンパイル
 tokei@DESKTOP-VGI8H91:~/develop/100Sogo_WebApl/frontend$ npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 
-
+### 参考
+https://reffect.co.jp/vue/vue-js-calendar-from-scratch
 
 
 
