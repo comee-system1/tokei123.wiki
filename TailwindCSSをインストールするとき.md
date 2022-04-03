@@ -8,3 +8,34 @@ npm install tailwindcss@latest postcss@latest autoprefixer@latest
 - postcss.config.js
 
 上記ファイルが作成される
+
+### tailwind.config.jsの編集
+```
+module.exports = {
+  // purge: [],　
+  purge: ['./index.html', './src/**/*.{vue,js,ts,jsx,tsx}'],
+  darkMode: false, // or 'media' or 'class'
+  theme: {
+    extend: {},
+  },
+  variants: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+### postcss.config.js
+```
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+```
+たぶんそのままでよい
+
+
+
+
+
