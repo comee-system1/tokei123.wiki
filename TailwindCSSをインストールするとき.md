@@ -35,6 +35,33 @@ module.exports = {
 ```
 たぶんそのままでよい
 
+### Tailwindをプロジェクトに含める
+
+プロジェクトの./src/にindex.cssファイルを作成し下記内容を記述する事で
+base、componentsとutilitiesスタイルの元ファイルの内容を置き換えなす。
+
+/src/index.css
+```
+@tailwind base;
+@tailwind components;
+@tailwind utilities
+
+```
+
+### CSSファイルのインポート
+/src/main.js
+
+```
+import router from './router/route.js'
+import vuetify from './plugins/vuetify'
+import '../index.css' //ここを追記
+
+Vue.config.productionTip = false
+```
+
+
+
+
 
 
 
