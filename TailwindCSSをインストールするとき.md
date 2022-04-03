@@ -59,6 +59,7 @@ import '../index.css' //ここを追記
 Vue.config.productionTip = false
 ```
 
+![image](https://user-images.githubusercontent.com/23257859/161420998-12076cbe-7f0b-4e41-b0b6-2ed6886fac20.png)
 
 
 
